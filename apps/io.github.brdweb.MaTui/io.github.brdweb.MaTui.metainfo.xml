@@ -34,6 +34,19 @@
   </categories>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="1.2.1" date="2026-12-09">
+      <description>
+        <p>
+          Ignore mid-playback media_item_played heartbeats without a playlog
+          update so Unplayed podcasts and progress-tracking views stop reloading
+          twice a minute during active playback, while settled, finished and
+          playlog_updated events still refresh immediately. Includes security
+          updates for url and serde_json plus locked updates to zbus, clap,
+          anyhow, uuid, serde and pin-project-lite. Physical desktop output
+          and media-key qualification remain unperformed.
+        </p>
+      </description>
+    </release>
     <release version="1.2.0" date="2026-11-13">
       <description>
         <p>
