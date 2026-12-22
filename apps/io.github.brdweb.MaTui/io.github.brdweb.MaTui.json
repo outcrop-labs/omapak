@@ -94,8 +94,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/brdweb/ma-tui.git",
-                    "tag": "v1.2.0",
-                    "commit": "e16911415f4012e012bc0544104228f29979b99f"
+                    "tag": "v1.3.0",
+                    "commit": "9c43f6170df70193544cdc5b3842bc45ebe9094e"
                 },
                 {
                     "type": "file",
