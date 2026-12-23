@@ -40,6 +40,9 @@
   </recommends>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="2.2.1" date="2026-12-22" type="stable">
+      <description><p>Preserves task due times, priorities, and repeat rules across Google Tasks sync (and rebuilds task reminder jobs on upload completion), saves parsed times and list hints in Quick Add task mode, defaults CLI task-add --time without --due to today, submits the task editor on Enter in date/time fields, notes when Google Tasks keeps time/priority/repeat local to the device, and, in native Arch/Omarchy installations, updates the built-in companion widget pin to v1.2.0.</p></description>
+    </release>
     <release version="2.2.0" date="2026-12-22" type="stable">
       <description><p>Full task parity with due times, priorities, subtasks, cross-list moves, local task list management, task reminders, search, undo/redo, and recurring RRULE tasks; meeting link detection for CalDAV and ICS with custom/Jitsi URL templates; an in-app Reminders tab, custom offsets up to 366 days, editable absolute reminders, and Quiet Hours; consistent date pickers, local calendar rename, and ICS subscription editing; event popover, context menu, metadata glyphs, time-blocking with drag-to-timeline, Go to date, Command palette, timeline zoom, event templates, and Quick-add upgrades; expanded omacalendarctl with man page and completions, richer deep links and desktop actions, and an optional read-only-by-default local MCP server (omacalendar-mcp). The database upgrades to schema 5; back up first if you may return to 2.1.</p></description>
     </release>
