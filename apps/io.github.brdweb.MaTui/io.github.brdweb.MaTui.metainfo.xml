@@ -34,6 +34,41 @@
   </categories>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="1.4.0" date="2026-12-25">
+      <description>
+        <p>
+          Draw album art with the Kitty graphics protocol (with automatic
+          Kitty, Sixel, and half-block detection), fetch 512-pixel covers for
+          Kitty and Sixel, and size pixel covers from reported cell dimensions.
+          Add a key_hints setting (also toggleable on the F2 settings screen)
+          for a compact one-line bottom status bar. Includes locked updates to
+          zbus 6.7.0, tokio 1.54.2, and zune-jpeg 0.5.17.
+        </p>
+      </description>
+    </release>
+    <release version="1.3.0" date="2026-12-22">
+      <description>
+        <p>
+          Target Music Assistant 2.11.1; 2.10.x keeps working. Play an album or
+          playlist from any of its tracks, read lyrics that follow playback, and
+          remove tracks from playlists you can edit. Show the running sleep
+          timer. On Music Assistant 2.11, move playlist tracks, bookmark places
+          in audiobooks and podcast episodes, and stop the sleep timer at the
+          end of an item or chapter. Recognise the local speaker on 2.11 and
+          move the embedded Sendspin client to 0.4.0. Real sound was tried on
+          one PipeWire laptop; latency and multi-room sync were not measured.
+        </p>
+      </description>
+    </release>
+    <release version="1.2.1" date="2026-12-09">
+      <description>
+        <p>
+          Stop progress-tracking views such as Unplayed podcasts from reloading
+          twice a minute during playback. Includes security updates for url and
+          serde_json and other locked dependency updates.
+        </p>
+      </description>
+    </release>
     <release version="1.2.0" date="2026-11-13">
       <description>
         <p>
