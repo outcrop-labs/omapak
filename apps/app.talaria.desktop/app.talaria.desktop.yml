@@ -50,8 +50,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/outcrop-labs/talaria
-        tag: desktop-v0.16.0
-        commit: c2312c6a9ce3582da4653900b5b8fc8e9cf4d143
+        tag: desktop-v0.17.0
+        commit: 6dfb06b1e829d9dcbf6aee85b9c64fd737763a4d
       # rust 1.97.1: desktop/src-tauri/rust-toolchain.toml pins it (edition
       # 2024 + the tauri `unstable` multiwebview feature). Self-contained
       # dist tarball; the wrapper dir is auto-stripped on extract.
