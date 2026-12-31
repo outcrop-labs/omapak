@@ -34,6 +34,36 @@
   </categories>
   <content_rating type="oars-1.1" />
   <releases>
+    <release version="3.0.0" date="2026-12-31">
+      <description>
+        <p>
+          Rebuild the F2 settings screen into a two-panel layout covering every
+          option with panel navigation, mouse support, preserved credentials for
+          offline editing, uninterrupted playback, and live display reloads. Add
+          custom colors.toml palettes with transparent background support and an
+          F2 color editor, F5 instant local filtering in both classic and panes
+          layouts, audio quality and DSP signal path display, optional braille
+          seek bar and player buttons in both layouts, queue item menu with Go
+          to album and artist, album art in desktop track notifications,
+          streamlined two-row classic bottom hints, and seek/track-transition
+          position stability fixes. Thanks to @RomRider (Jérôme Wiedemann) for
+          the fork work brought upstream in this release.
+        </p>
+      </description>
+    </release>
+    <release version="2.0.0" date="2026-12-30">
+      <description>
+        <p>
+          Add the optional bordered panes layout, optional mouse support in both
+          layouts, Appears on artist albums on Music Assistant 2.11+, online
+          provider fallback for library track lyrics, Sendspin 1.0 wire-name
+          translation for Music Assistant 2.11+, clean disconnect and closed-PTY
+          handling, and single local-speaker locking with MPRIS handoff across
+          running instances. Includes locked updates to rustix, tokio 1.55.0,
+          zbus 6.10.0, uuid 1.30.0, and zune-jpeg 0.5.19.
+        </p>
+      </description>
+    </release>
     <release version="1.4.0" date="2026-12-25">
       <description>
         <p>
